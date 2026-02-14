@@ -6,7 +6,7 @@ const fs = require('fs');
 const app = express();
 const PORT = process.env.PORT || 3001;
 
-app.use(cors({ origin: ['http://localhost:3000', 'http://127.0.0.1:3000'] }));
+app.use(cors({ origin: ['http://localhost:3000', 'http://127.0.0.1:3000', 'https://unifinderapp.netlify.app'] }));
 app.use(express.json());
 
 const UNIVERSITIES_PATH = path.join(__dirname, 'data', 'universities.json');
